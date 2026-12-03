@@ -1,0 +1,172 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body {
+  background-color: #0b0b0f;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  min-height: 100vh;
+}
+
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 0;
+}
+
+
+.container h1 {
+  text-align: center;
+  font-size: 42px;
+  font-weight: bold;
+  margin-bottom: 35px;
+  color: #ffffff;
+  letter-spacing: 1px;
+}
+
+
+form {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  max-width: 650px;
+  margin: 0 auto 45px;
+}
+
+
+form input {
+  flex: 1;
+  min-width: 0;
+  padding: 15px 18px;
+  font-size: 16px;
+  background-color: #1a1a23;
+  color: white;
+  border: 1px solid #33333f;
+  border-radius: 8px;
+  outline: none;
+}
+
+form input::placeholder {
+  color: #999;
+}
+
+form input:focus {
+  border-color: #e50914;
+  box-shadow: 0 0 8px rgba(229, 9, 20, 0.3);
+}
+
+
+form button {
+  padding: 15px 28px;
+  background-color: #e50914;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+form button:hover {
+  background-color: #b20710;
+  transform: translateY(-2px);
+}
+
+
+form span {
+  color: #ff5555;
+  font-size: 14px;
+  align-self: center;
+}
+
+
+.movie-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 25px;
+}
+
+
+.movies {
+  background-color: #191920;
+  border: 1px solid #292933;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+
+.movies:hover {
+  transform: translateY(-7px);
+  border-color: #e50914;
+  box-shadow: 0 10px 25px rgba(229, 9, 20, 0.2);
+}
+
+
+.movies img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  display: block;
+  background-color: #252530;
+}
+
+
+.movies h4 {
+  padding: 15px 12px;
+  font-size: 16px;
+  text-align: center;
+  color: #ffffff;
+  line-height: 1.4;
+}
+
+
+.container > h3 {
+  text-align: center;
+  color: #e50914;
+  margin-bottom: 25px;
+}
+
+
+@media (max-width: 600px) {
+  .container {
+    width: 92%;
+    padding-top: 30px;
+  }
+
+  .container h1 {
+    font-size: 32px;
+  }
+
+  form {
+    flex-wrap: wrap;
+  }
+
+  form input {
+    width: 100%;
+  }
+
+  form button {
+    width: 100%;
+  }
+
+  .movie-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+  }
+
+  .movies img {
+    height: 220px;
+  }
+
+  .movies h4 {
+    font-size: 14px;
+  }
+}
